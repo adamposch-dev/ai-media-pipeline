@@ -1,0 +1,2 @@
+# Uses Python 3.11+ standard library only for core RSS, LLM REST, and SRT generation.
+# Install ffmpeg system binary for video rendering.
